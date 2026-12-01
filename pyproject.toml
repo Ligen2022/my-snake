@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commit-msg-lint"
+version = "0.1.0"
+description = "Lint commit messages against a Conventional Commits subset"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "my-snake" }]
+
+[project.scripts]
+commit-msg-lint = "commit_msg_lint.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["commit_msg_lint*"]
